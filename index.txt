@@ -1,0 +1,91 @@
+act: doc5.txt,0.9094
+algebra: doc1.txt,0.6990
+algorithm: doc2.txt,0.6990
+allow: doc1.txt,0.3979 doc5.txt,0.3979
+architectur: doc5.txt,0.6990
+array: doc4.txt,0.6990
+artifici: doc2.txt,0.6990
+base: doc2.txt,0.6990
+basic: doc4.txt,0.6990
+brain: doc5.txt,0.6990
+build: doc2.txt,0.6990
+c: doc4.txt,0.6990
+calcul: doc1.txt,0.6990
+central: doc5.txt,0.6990
+collect: doc3.txt,0.6990
+compon: doc5.txt,0.6990
+comput: doc2.txt,0.2218 doc4.txt,0.2218 doc5.txt,0.2218
+core: doc5.txt,0.6990
+corpu: doc3.txt,0.6990
+cosin: doc1.txt,0.6990
+cpu: doc5.txt,0.6990
+data: doc2.txt,0.3979 doc4.txt,0.5878
+decis: doc2.txt,0.6990
+document: doc1.txt,0.5177 doc3.txt,0.5177
+effici: doc4.txt,0.6990
+engin: doc3.txt,0.6990
+evalu: doc3.txt,0.6990
+explicitli: doc2.txt,0.6990
+focus: doc2.txt,0.6990
+format: doc4.txt,0.6990
+frequenc: doc3.txt,0.9094
+human: doc2.txt,0.6990
+identifi: doc1.txt,0.6990
+import: doc3.txt,0.6990
+improv: doc5.txt,0.6990
+includ: doc5.txt,0.6990
+inform: doc1.txt,0.6990
+intellig: doc2.txt,0.6990
+interact: doc2.txt,0.6990
+invers: doc3.txt,0.6990
+languag: doc2.txt,0.5177 doc4.txt,0.3979
+learn: doc2.txt,0.6990
+level: doc4.txt,0.6990
+like: doc4.txt,0.6990
+link: doc4.txt,0.6990
+list: doc4.txt,0.6990
+logic: doc5.txt,0.6990
+low: doc4.txt,0.6990
+machin: doc2.txt,0.6990
+make: doc2.txt,0.6990
+manag: doc4.txt,0.9094
+measur: doc3.txt,0.6990
+memori: doc4.txt,0.6990
+mine: doc3.txt,0.6990
+model: doc1.txt,0.5177 doc2.txt,0.3979
+modern: doc5.txt,0.6990
+natur: doc2.txt,0.6990
+often: doc3.txt,0.6990
+organ: doc4.txt,0.6990
+perform: doc5.txt,0.6990
+physic: doc5.txt,0.6990
+predict: doc2.txt,0.6990
+primari: doc5.txt,0.6990
+process: doc2.txt,0.3979 doc5.txt,0.3979
+processor: doc5.txt,0.9094
+program: doc2.txt,0.3979 doc4.txt,0.3979
+queri: doc1.txt,0.6990
+repres: doc1.txt,0.6990
+retriev: doc1.txt,0.6990
+scienc: doc4.txt,0.6990
+score: doc3.txt,0.6990
+search: doc3.txt,0.6990
+similar: doc1.txt,0.6990
+singl: doc5.txt,0.6990
+space: doc1.txt,0.6990
+stand: doc3.txt,0.6990
+statist: doc3.txt,0.6990
+storag: doc4.txt,0.6990
+structur: doc4.txt,0.9094
+subfield: doc2.txt,0.6990
+technolog: doc5.txt,0.6990
+term: doc3.txt,0.6990
+text: doc1.txt,0.3979 doc3.txt,0.3979
+train: doc2.txt,0.6990
+two: doc5.txt,0.6990
+unit: doc5.txt,0.6990
+use: doc1.txt,0.2218 doc3.txt,0.2886 doc4.txt,0.2218
+vector: doc1.txt,0.9094
+weight: doc3.txt,0.6990
+without: doc2.txt,0.6990
+word: doc3.txt,0.6990
