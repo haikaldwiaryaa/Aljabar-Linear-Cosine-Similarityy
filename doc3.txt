@@ -1,0 +1,1 @@
+TF-IDF is a statistical measure used to evaluate how important a word is to a document in a collection or corpus.

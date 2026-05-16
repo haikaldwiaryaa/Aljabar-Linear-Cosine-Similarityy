@@ -1,0 +1,1 @@
+Vector space model is an algebraic model for representing text documents as vectors of identifiers.
