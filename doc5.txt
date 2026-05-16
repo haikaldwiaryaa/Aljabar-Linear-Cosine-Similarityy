@@ -1,0 +1,1 @@
+The central processing unit is the primary component of a computer that acts as its brain. Modern CPU architecture includes hyper-threading technology, which allows a single physical processor core to act as two logical processors to improve performance.

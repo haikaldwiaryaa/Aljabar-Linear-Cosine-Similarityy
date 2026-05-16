@@ -1,0 +1,1 @@
+In computer science, a data structure is a data organization, management, and storage format. Arrays and linked lists are basic data structures used in low level programming languages like C to manage memory efficiently.

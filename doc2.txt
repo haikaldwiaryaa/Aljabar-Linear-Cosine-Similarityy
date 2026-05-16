@@ -1,1 +1,1 @@
-Information retrieval is the activity of obtaining information system resources that are relevant to an information need from a collection of those resources.
+Machine learning algorithms build a model based on training data to make predictions or decisions without being explicitly programmed. Natural language processing is a subfield of artificial intelligence that focuses on the interaction between computers and human language.

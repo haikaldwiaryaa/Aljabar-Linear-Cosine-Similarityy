@@ -1,1 +1,1 @@
-Vector space model is an algebraic model for representing text documents as vectors of identifiers.
+The vector space model is an algebraic model used in information retrieval. It represents text documents as vectors of identifiers, allowing for the calculation of cosine similarity between a query and a document.

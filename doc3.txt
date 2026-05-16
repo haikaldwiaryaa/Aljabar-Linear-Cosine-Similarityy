@@ -1,1 +1,1 @@
-TF-IDF is a statistical measure used to evaluate how important a word is to a document in a collection or corpus.
+TF-IDF stands for term frequency inverse document frequency. It is a statistical measure used to evaluate how important a word is to a document in a collection or corpus. This weight is often used in search engine scoring and text mining.
